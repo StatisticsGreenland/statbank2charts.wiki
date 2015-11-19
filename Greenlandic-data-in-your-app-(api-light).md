@@ -16,18 +16,20 @@ You simply use the Statbank web-interphase to find the table you need by followi
 1)	Find your table, by selecting   
 a.	Subject, Table  
 b.	Variables/Values  
-2)	Pivoting your selected table  
+2)      Get table
 3)	Perhaps add some calculations  
-4)	Perhaps show as chart  
+4)	Perhaps show as graphs    
 5)	Save your query  
 a.	Select what action to take, when data is updated  
 b.	Select how you want response to query (on screen, file etc)  
 
 This will return a unique link to your table. 
-http://bank.stat.gl/sq/9915a75b-1dff-4a7b-b920-a378355fdce6
-The link gives a table on screen, but could as easy have returned a file.
-A chart or a table can for instance be integrated on a web-site, in a document or spreadsheet.
+http://bank.stat.gl/sq/9915a75b-1dff-4a7b-b920-a378355fdce6  
+  
+This link give you a table on screen, but if output has been chosen as JSON-STAT it would have returned a file.
+A chart or a table can be integrated on a web-site, in a document or spreadsheet.
 
+  
 # Getting started
 www.tourismstat.gl presents data directly from our Statbank. Greenland Tourism has defined their users needs and webby award winning Kathart.dk has implemented their visions on the website.
 
@@ -37,11 +39,12 @@ See http://www.stat.gl/demo
 
 The code is also available for free on GitHub
 
-The example will run on any dataset that fulfills a few criteria one has to secure when defining a table in the Statbank.
+The example will run on any dataset that fulfills a few criterias one has to secure when defining a table in the Statbank.
 
-1st  variable must be time    
-2nd variable with multiple categories  
-3rd variable with only one category  
+a.      Select all values from variable holding 'time'  
+b.      Select one variable with 2-6 values (to look nice)  
+c.      Select zero or one value from other variables  
+
 
 Like this:  
 
@@ -49,10 +52,17 @@ Like this:
 
 Also remember to have results in JSON-STAT format
 
+
+The server running the statbank is required to:  
+a.      Allow saved queries  
+b.      Allow JSON-STAT output  
+c.      Http response header must allow CORS  
+d.      TIMEVAL must be defined for tables that can be used, as this defines a role (time) to a variable
+e.      Also define GEO if JSON-STAT output should define role 
+
  
 
-
-http://bank.stat.gl/sq/6c6608b5-a3cb-4ec9-ad46-0d3985827306
+http://bank.stat.gl/sq/6c6608b5-a3cb-4ec9-ad46-0d3985827306  
  
  
 
