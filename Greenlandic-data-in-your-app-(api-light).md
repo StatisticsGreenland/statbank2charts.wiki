@@ -14,9 +14,9 @@ This is meant not only for it-specialists, but for everyone who needs to include
 You simply use the Statbank web-interphase to find the table you need by following these steps:
 
 1)	Find your table, by selecting   
-a.	Subject, Table  
-b.	Variables/Values  
-2)      Get table
+  a.	Subject, Table  
+  b.	Variables/Values    
+2)      Get table  
 3)	Perhaps add some calculations  
 4)	Perhaps show as graphs    
 5)	Save your query  
