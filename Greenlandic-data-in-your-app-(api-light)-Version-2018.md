@@ -71,6 +71,7 @@ The Statbank can be fully integrated in other solutions by it-specialist using o
 
 Sweden: www.scb.se/api   
 Finland: http://pxnet2.stat.fi/api1.html    
+Samples: http://www.ssb.no/omssb/tjenester-og-verktoy/api/px-api/eksempler-pa-kode
 
 And with a twist  
 Denmark: www.dst.dk/api  
